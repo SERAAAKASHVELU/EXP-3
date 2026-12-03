@@ -71,7 +71,8 @@ To control the status of the given lamp by using two-way switches.
 ### Tabulation 2: Truth table – cross connection
 
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
-![Uploading image.png…]()
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/00bfc8b1-6991-4b04-a62d-b2a03f1cd107" />
+
 
 
 

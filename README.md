@@ -60,7 +60,7 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/80adab3e-527f-4099-9f95-95fbe028020c" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/80adab3e-527f-4099-9f95-95fbe028020c" /
 
 
 **Figure 2:** Staircase wiring – cross connection
@@ -68,8 +68,8 @@ To control the status of the given lamp by using two-way switches.
 ### Tabulation 2: Truth table – cross connection
 
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+<img width="720" height="1070" alt="WhatsApp Image 2026-12-03 at 11 27 41 PM" src="https://github.com/user-attachments/assets/71c06192-1e68-4e6d-a75e-bed63e25ec6f" />
 
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/25509f1a-16ea-410e-aa92-aaac83dc0099" />
 
 
 ## SIMULATION USING PROTEUS

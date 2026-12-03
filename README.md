@@ -60,7 +60,7 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/80adab3e-527f-4099-9f95-95fbe028020c" /
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/80adab3e-527f-4099-9f95-95fbe028020c" />
 
 
 **Figure 2:** Staircase wiring – cross connection
